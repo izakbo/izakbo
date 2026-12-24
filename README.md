@@ -9,18 +9,19 @@ I build practical tools for the home, the TV screen and the desktop: local first
 | Area | What I build |
 |---|---|
 | 🏠 **Smart home** | Home Assistant dashboards, automations and blueprints |
-| 📺 **TV apps** | An Apple TV-style home screen for Fire TV and Android TV |
+| 📺 **TV apps** | A home screen for Fire TV and Android TV |
 | 🤖 **AI tools** | Small utilities around Claude Code |
 | 🎬 **Video and design** | Interfaces, motion and editing workflows |
 
-## Coming soon
+## Projects
 
-These projects are being cleaned up before their first public release:
-
-- **maison-liquid**: a full-screen "liquid glass" dashboard card for Home Assistant
-- **home-alerts-blueprints**: alerts for locks, batteries, cameras and offline devices
-- **pont-pc-mac**: lets Claude Code on a PC and on a Mac exchange messages and files over the home Wi-Fi
-- **Accueil**: a TV home screen with an optional Home Assistant remote
+| Project | What it does |
+|---|---|
+| [maison-liquid](https://github.com/izakbo/maison-liquid) | Full-screen "liquid glass" dashboard card for Home Assistant, in English and French |
+| [accueil-tv](https://github.com/izakbo/accueil-tv) | Home screen for Fire TV and Android TV, with a phone remote and optional Home Assistant controls |
+| [home-alerts-blueprints](https://github.com/izakbo/home-alerts-blueprints) | Home Assistant alerts for locks, batteries, cameras and offline devices |
+| [pont-pc-mac](https://github.com/izakbo/pont-pc-mac) | Lets Claude Code on a PC and on a Mac exchange messages and files over the home Wi-Fi |
+| [jarvis-home-plugins](https://github.com/izakbo/jarvis-home-plugins) | Three unofficial plugins for the JARVIS voice assistant by FatihMakes: Home Assistant, TV and Mac |
 
 ## Tools
 
